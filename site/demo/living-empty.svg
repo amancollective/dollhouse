@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900"><title>An empty living room (made up)</title><rect width="1200" height="900" fill="#F0ECE4"/>
+<polygon points="0,0 170,90 170,640 0,900" fill="#E4DED3"/>
+<polygon points="1200,0 1030,90 1030,640 1200,900" fill="#E9E3D8"/>
+<polygon points="170,640 1030,640 1200,900 0,900" fill="#E2CDA9"/>
+<g stroke="#C9AE86" stroke-width="2" opacity=".55"><line x1="170" y1="640" x2="0" y2="900"/><line x1="256" y1="640" x2="120" y2="900"/><line x1="342" y1="640" x2="240" y2="900"/><line x1="428" y1="640" x2="360" y2="900"/><line x1="514" y1="640" x2="480" y2="900"/><line x1="600" y1="640" x2="600" y2="900"/><line x1="686" y1="640" x2="720" y2="900"/><line x1="772" y1="640" x2="840" y2="900"/><line x1="858" y1="640" x2="960" y2="900"/><line x1="944" y1="640" x2="1080" y2="900"/><line x1="1030" y1="640" x2="1200" y2="900"/></g>
+<rect x="170" y="626" width="860" height="14" fill="#FFFFFF"/>
+<rect x="170" y="80" width="860" height="10" fill="#FFFFFF"/>
+<rect x="408" y="178" width="384" height="324" fill="#FFFFFF"/>
+<rect x="420" y="190" width="360" height="300" fill="#BFD7E3"/>
+<rect x="420" y="376.0" width="360" height="114.0" fill="#A9C79A"/>
+<circle cx="679.2" cy="340.0" r="66.0" fill="#7FA36E"/>
+<rect x="675.6" y="370.0" width="8" height="90.0" fill="#6B5A44"/>
+<rect x="596.0" y="190" width="8" height="300" fill="#FFFFFF"/>
+<rect x="420" y="336.0" width="360" height="8" fill="#FFFFFF"/></svg>

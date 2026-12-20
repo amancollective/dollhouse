@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Dollhouse</title>
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../shared/base.css">
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <header class="top">
+    <img src="../logo.svg" alt="Dollhouse" class="logo" width="112" height="28">
+    <nav id="tabs" aria-label="Dollhouse">
+      <a href="#listings" data-tab="listings">Listings</a>
+      <a href="#settings" data-tab="settings">Settings</a>
+    </nav>
+    <span class="mute top-note" id="left"></span>
+  </header>
+
+  <div id="demo-bar" class="demo-bar" hidden>This is a demo with made-up rooms. Staging here is pretend and nothing is sent anywhere. <a href="https://github.com/amancollective/dollhouse#install-it">Run your own Dollhouse</a> to stage real photos with your own image AI key.</div>
+
+  <main>
+    <section id="signin" class="card narrow" hidden>
+      <h1>Sign in to Dollhouse</h1>
+      <form id="signin-form" class="form">
+        <label>Password <input id="password" type="password" autocomplete="current-password" required></label>
+        <p class="error" id="signin-error" hidden></p>
+        <button class="btn primary" type="submit">Sign in</button>
+      </form>
+    </section>
+
+    <section id="offline" class="card narrow" hidden>
+      <h1>Dollhouse isn't running</h1>
+      <p class="quiet">This page needs the Dollhouse server. Start it with <code>npm start</code>, or <a href="#demo" id="try-demo">try the demo</a>.</p>
+    </section>
+
+    <section id="listings" class="tab" hidden>
+      <div class="layout">
+        <aside class="side">
+          <form id="new-listing" class="row nowrap">
+            <input id="new-name" placeholder="New listing, like 12 Elm St" aria-label="New listing name" maxlength="120">
+            <button class="btn primary" type="submit">Add</button>
+          </form>
+          <ul id="listing-list" class="listing-list"></ul>
+          <p class="mute" id="no-listings">Add a listing to start. Use its address as the name.</p>
+        </aside>
+
+        <div id="listing" class="listing" hidden>
+          <div class="split">
+            <div>
+              <h1 id="listing-name"></h1>
+              <p class="quiet" id="listing-lead"></p>
+            </div>
+            <div class="row">
+              <button id="rename" class="btn small" type="button">Rename</button>
+              <button id="remove-listing" class="btn small danger" type="button">Remove</button>
+            </div>
+          </div>
+
+          <label id="drop" class="drop">
+            <input id="upload" type="file" accept="image/jpeg,image/png,image/webp" multiple>
+            <span><b>Add photos of empty rooms</b><br><span class="mute">Drop them here or click to choose. JPEG, PNG or WebP, up to 25 MB each.</span></span>
+          </label>
+          <p class="mute" id="upload-progress" hidden></p>
+
+          <div id="photos" class="photos"></div>
+
+          <div class="card download-card">
+            <div>
+              <h2>Download for the listing</h2>
+              <p class="quiet" id="download-lead">Approve one staged version of each photo you want to use.</p>
+            </div>
+            <a id="download" class="btn primary" href="#" download>Download approved photos</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="settings" class="tab" hidden>
+      <div class="intro">
+        <h1>Settings</h1>
+        <p class="quiet">Dollhouse sends each photo to an image AI service with your own key, so you pay that service directly for what you use. Your keys stay on your Dollhouse server.</p>
+      </div>
+      <form id="settings-form" class="two">
+        <div class="card form">
+          <h2>Image service</h2>
+          <div id="providers" class="providers"></div>
+          <div id="provider-fields" class="form"></div>
+        </div>
+        <div class="card form">
+          <h2>Label and limit</h2>
+          <label class="check"><input id="label" type="checkbox"> <span>Stamp a label on every staged photo</span></label>
+          <label>Label words <input id="label-text" maxlength="40"></label>
+          <p class="warn" id="label-warn" hidden>Most MLS rules require virtually staged photos to be marked as staged. If you turn the label off, mark them another way where you publish them.</p>
+          <label>Photos a month <span class="hint">Dollhouse stops after this many staging requests in a calendar month, so a mistake can't run up a big bill.</span><input id="limit" type="number" min="0" max="100000" step="1"></label>
+          <p class="mute" id="limit-left"></p>
+          <p class="error" id="settings-error" hidden></p>
+          <div class="row"><button class="btn primary" type="submit">Save settings</button></div>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <dialog id="compare" class="compare">
+    <div class="compare-head">
+      <h2 id="compare-title"></h2>
+      <button class="btn small" type="button" id="compare-close">Close</button>
+    </div>
+    <div class="slider" id="slider">
+      <img id="cmp-before" alt="">
+      <div class="after" id="cmp-after-wrap"><img id="cmp-after" alt=""></div>
+      <div class="handle" id="cmp-handle" aria-hidden="true"></div>
+      <span class="tag tag-l">Original</span><span class="tag tag-r">Staged</span>
+    </div>
+    <input id="cmp-range" type="range" min="0" max="100" value="50" aria-label="Slide between the original and the staged photo">
+    <p class="quiet" id="compare-note">Check that the walls, windows, floors and views look the same as the original before you approve.</p>
+    <div class="row">
+      <button class="btn primary" type="button" id="cmp-approve">Approve for the listing</button>
+      <a class="btn" id="cmp-download" href="#" download>Download this one</a>
+      <button class="btn danger" type="button" id="cmp-remove">Remove this version</button>
+    </div>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" hidden></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+# Lets "Deploy to Render" set up Dollhouse in a few clicks. It builds the Docker
+# image (which has ffmpeg) and keeps photos on a small disk, which needs one of
+# Render's paid plans.
+services:
+  - type: web
+    name: dollhouse
+    runtime: docker
+    plan: starter
+    healthCheckPath: /health
+    disk:
+      name: dollhouse-data
+      mountPath: /data
+      sizeGB: 5
+    envVars:
+      - key: DOLLHOUSE_PASSWORD
+        generateValue: true
+      - key: DOLLHOUSE_SECRET
+        generateValue: true
+      - key: DOLLHOUSE_TRUST_PROXY
+        value: "1"
+      - key: DOLLHOUSE_OPENAI_KEY
+        sync: false

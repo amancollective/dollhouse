@@ -1,0 +1,34 @@
+name: Something's broken
+description: Dollhouse isn't doing what it should.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what did you see instead?
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where?
+      options:
+        - Uploading photos
+        - Staging with OpenAI, fal or Replicate
+        - Room types and styles
+        - The label
+        - Approving and downloading
+        - Running it on a server
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: What happened
+      description: Say which service and model you used, the room type and style, and what came back. You can attach the original photo if you own it. Never paste your API key. Remove anything private first.
+  - type: input
+    id: setup
+    attributes:
+      label: Browser, device or system
+      placeholder: e.g. Docker on Render, Node 22 and ffmpeg on a VPS

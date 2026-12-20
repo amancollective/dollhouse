@@ -1,0 +1,33 @@
+{
+  "name": "dollhouse",
+  "version": "1.0.0",
+  "description": "Furnished listing photos in minutes, not weeks. Dollhouse adds furniture to photos of empty rooms with your own image AI key (OpenAI, fal or Replicate), labels every staged photo as virtually staged and keeps the original beside it. You host it.",
+  "type": "module",
+  "license": "AGPL-3.0-only",
+  "private": true,
+  "author": "Aman Dudeja (https://amandudeja.com)",
+  "homepage": "https://github.com/amancollective/dollhouse",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/amancollective/dollhouse.git"
+  },
+  "bugs": {
+    "url": "https://github.com/amancollective/dollhouse/issues"
+  },
+  "keywords": [
+    "virtual-staging",
+    "real-estate",
+    "listing-photos",
+    "ai-images",
+    "openai",
+    "self-hosted"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node --watch server.mjs",
+    "start": "node server.mjs",
+    "test": "node --test \"test/*.test.js\""
+  }
+}

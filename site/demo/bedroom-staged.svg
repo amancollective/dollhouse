@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900"><title>The same bedroom, virtually staged (made up)</title><rect width="1200" height="900" fill="#EEF0EA"/>
+<polygon points="0,0 170,90 170,640 0,900" fill="#E4DED3"/>
+<polygon points="1200,0 1030,90 1030,640 1200,900" fill="#E9E3D8"/>
+<polygon points="170,640 1030,640 1200,900 0,900" fill="#D9C29C"/>
+<g stroke="#C9AE86" stroke-width="2" opacity=".55"><line x1="170" y1="640" x2="0" y2="900"/><line x1="256" y1="640" x2="120" y2="900"/><line x1="342" y1="640" x2="240" y2="900"/><line x1="428" y1="640" x2="360" y2="900"/><line x1="514" y1="640" x2="480" y2="900"/><line x1="600" y1="640" x2="600" y2="900"/><line x1="686" y1="640" x2="720" y2="900"/><line x1="772" y1="640" x2="840" y2="900"/><line x1="858" y1="640" x2="960" y2="900"/><line x1="944" y1="640" x2="1080" y2="900"/><line x1="1030" y1="640" x2="1200" y2="900"/></g>
+<rect x="170" y="626" width="860" height="14" fill="#FFFFFF"/>
+<rect x="170" y="80" width="860" height="10" fill="#FFFFFF"/>
+<rect x="708" y="188" width="254" height="294" fill="#FFFFFF"/>
+<rect x="720" y="200" width="230" height="270" fill="#BFD7E3"/>
+<rect x="720" y="367.4" width="230" height="102.6" fill="#A9C79A"/>
+<circle cx="885.6" cy="335.0" r="59.4" fill="#7FA36E"/>
+<rect x="883.3" y="362.0" width="8" height="81.0" fill="#6B5A44"/>
+<rect x="831.0" y="200" width="8" height="270" fill="#FFFFFF"/>
+<rect x="720" y="331.0" width="230" height="8" fill="#FFFFFF"/>
+<rect x="230" y="700" width="560" height="160" rx="10" fill="#D6CCBD"/>
+<rect x="250" y="380" width="460" height="170" rx="18" fill="#5E7A68"/>
+<rect x="230" y="530" width="500" height="200" rx="14" fill="#FFFFFF"/>
+<rect x="230" y="600" width="500" height="130" rx="14" fill="#C9D3CB"/>
+<rect x="230" y="640" width="500" height="22" fill="#D9A066"/>
+<rect x="280" y="500" width="170" height="70" rx="18" fill="#F4F1EA"/><rect x="500" y="500" width="170" height="70" rx="18" fill="#F4F1EA"/>
+<rect x="240" y="730" width="14" height="30" fill="#6B5A44"/><rect x="706" y="730" width="14" height="30" fill="#6B5A44"/>
+<rect x="770" y="560" width="110" height="90" rx="6" fill="#C9A77C"/><rect x="780" y="650" width="10" height="40" fill="#A8865C"/><rect x="860" y="650" width="10" height="40" fill="#A8865C"/>
+<rect x="810" y="500" width="8" height="60" fill="#22302A"/><path d="M786 500 L842 500 L830 460 L798 460 Z" fill="#F3E3C8"/>
+<rect x="300" y="210" width="110" height="140" fill="#FFFFFF"/><rect x="310" y="220" width="90" height="120" fill="#BFD0C4"/>
+<rect x="430" y="230" width="90" height="110" fill="#FFFFFF"/><rect x="440" y="240" width="70" height="90" fill="#D9A066" opacity=".8"/>
+<g><rect x="26" y="834" width="250" height="46" rx="4" fill="#22302A" fill-opacity=".8"/><text x="46" y="865" font-family="Epilogue, Helvetica, Arial, sans-serif" font-weight="700" font-size="24" fill="#FFFFFF">Virtually staged</text></g></svg>
